@@ -1,0 +1,493 @@
+h2{
+    font-weight: 500;
+    font-size: 52px;
+    line-height: 72px;
+    color: #000000;
+}
+p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #000000;
+}
+#food{
+    position: relative;
+}
+#food header{
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 99;
+    background: unset;
+    box-shadow: unset;
+}
+#food .header__call svg path{
+    fill: #FFFFFF;
+}
+#food .header__phone{
+    color: #FFFFFF;
+}
+#food .header__basket span{
+    color: #FFFFFF;
+
+}
+.food__fon{
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 124px 0 239px;
+}
+.food__logo{
+    display: flex;
+    margin-left: auto;
+    margin-right: 0;
+    justify-content: flex-end;
+}
+.food__main{
+    position: relative;
+}
+.food__flex{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.food__title{
+    max-width: 580px;
+    width: 100%;
+}
+.food__title h1{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 44px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+.food__title p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #EAEAEA;
+    margin-top: 26px;
+}
+.food__rev{
+    display: flex;
+    align-items: center;
+    margin-bottom: -50px;
+}
+.food__stock{
+    margin-right: 8px;
+    background-image: url("../img/yar5.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 263px;
+    width: 100%;
+    height: 100px;
+    padding: 10px 20px 10px 10px;
+}
+.food__stock strong{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+}
+.food__stock p{
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    margin-top: 8px;
+}
+.food__icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(53.28deg, #7C5723 0%, #FBE69A 100%), #D9D9D9;
+}
+.fon__menu{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(31, 31, 31, 0.47);
+    z-index: 99;
+}
+.menu__home ul{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 22px 0;
+}
+.menu__home ul li a{
+    text-align: center;
+}
+.menu__home ul li a img{
+    text-align: center;
+}
+.menu__home ul li a span{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+    color: #FFFFFF;
+    display: block;
+    margin-top: 13px;
+}
+
+.marg-all__rol{
+    margin-top: 160px;
+}
+.rolls__tit{
+    display: flex;
+    align-items: center;
+}
+.rolls__menu{
+    margin-left: 25px;
+}
+.rolls__menu ul{
+    display: flex;
+    align-items: center;
+}
+.rolls__menu ul li{
+    margin-right: 18px;
+}
+.rolls__menu ul li a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+    color: #000000;
+    padding: 9px 27px;
+    width: max-content;
+    background: #F1F1F1;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.rolls__menu ul li a:hover{
+    background: #313131;
+    color: #ffffff;
+}
+.rolls__flex{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px -10px 0;
+}
+.rolls__box{
+    width: 25%;
+    padding: 15px 10px;
+}
+.rolls__info{
+    background: #F5F5F5;
+    padding: 9px 20px 20px;
+}
+.rolls__photo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 179px;
+}
+.rolls__cnt{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 128px;
+}
+#rolls .rolls__cnt{
+    height: 196px;
+}
+.rolls__name a{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #000000;
+}
+.rolls__name p{
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 15px;
+    color: #747474;
+    margin-top: 14px;
+}
+.rolls__add{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.rolls__price{
+    display: flex;
+    align-items: center;
+}
+.rolls__price strong{
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 27px;
+    color: #000000;
+    display: block;
+    margin-right: 6px;
+}
+.add-catalog-val-count{
+    display: flex;
+    align-items: center;
+}
+.add-catalog-val-count label{
+    width: 30px;
+}
+.catalog-count-value{
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 27px;
+    color: #000000;
+    background: unset;
+    text-align: center;
+    width: 100%;
+}
+.decrement, .increment{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 27px;
+    color: #000000;
+    cursor: pointer;
+    text-align: center;
+}
+
+#desserts .rolls__cnt, #sauces .rolls__cnt{
+    height: 198px;
+}
+#beverages{
+    margin-bottom: 130px;
+}
+@media (max-width: 1299px){
+    .marg-all__rol {
+        margin-top: 120px;
+    }
+    .food__fon {
+        padding: 110px 0 210px;
+    }
+    .food__rev {
+        margin-bottom: 0;
+    }
+    .menu__home ul {
+        padding: 16px 0;
+    }
+}
+@media (max-width: 1099px){
+    h2 {
+        font-size: 42px;
+        line-height: 54px;
+    }
+    .food__logo {
+        max-width: 220px;
+        width: 100%;
+    }
+    .food__title {
+        max-width: 500px;
+    }
+    .food__title h1 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+    .marg-all__rol {
+        margin-top: 80px;
+    }
+    .rolls__info {
+        padding: 9px 10px 15px;
+    }
+    .rolls__flex {
+        margin: 40px -5px 0;
+    }
+    .rolls__box {
+        padding: 10px 5px;
+    }
+    #beverages {
+        margin-bottom: 80px;
+    }
+}
+@media (max-width: 991px){
+    .food__logo {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+    .food__title h1 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    .food__title p {
+        font-size: 14px;
+        line-height: 22px;
+        margin-top: 20px;
+    }
+    .food__stock{
+        display: none;
+    }
+    .food__rev {
+        margin-bottom: 0;
+        position: absolute;
+        left: 0;
+        top: 20px;
+    }
+    .food__icon {
+        width: 90px;
+        height: 90px;
+    }
+    .food__fon {
+        padding: 110px 0 170px;
+    }
+    .menu__home{
+        overflow-x: scroll;
+    }
+    .menu__home ul {
+        width: 800px;
+    }
+    .rolls__box {
+        width: 33%;
+    }
+    .rolls__tit {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .rolls__menu {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    h2 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+}
+@media (max-width: 760px){
+    .rolls__menu {
+        overflow-x: scroll;
+    }
+    .rolls__menu ul {
+        display: flex;
+        align-items: center;
+        width: 500px;
+        padding-bottom: 15px;
+    }
+    .rolls__box {
+        width: 50%;
+    }
+    h2 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+    .marg-all__rol {
+        margin-top: 60px;
+    }
+    .rolls__flex {
+        margin: 20px -5px 0;
+    }
+}
+@media (max-width: 570px){
+    .rolls__menu ul {
+        width: 347px;
+    }
+    .rolls__menu ul li a {
+        font-size: 12px;
+        line-height: 17px;
+        padding: 9px 20px;
+    }
+    .food__icon {
+        width: 52px;
+        height: 52px;
+    }
+    .food__icon img{
+        width: 40px;
+    }
+    .food__title h1 {
+        font-size: 14px;
+        line-height: 21px;
+    }
+    .rolls__menu ul li {
+        margin-right: 8px;
+    }
+    .food__title p {
+        font-size: 12px;
+        line-height: 16px;
+        margin-top: 10px;
+    }
+    .food__logo {
+        max-width: 176px;
+    }
+    .menu__home ul li a span {
+        font-size: 12px;
+        line-height: 21px;
+        margin-top: 10px;
+    }
+    .menu__home ul {
+        width: 540px;
+    }
+
+    .rolls__flex {
+        margin: 20px 0 0;
+    }
+    .rolls__box {
+        width: 100%;
+        padding: 10px 0;
+    }
+    .rolls__info {
+        padding: 10px 5px 10px 0;
+        display: flex;
+        align-items: flex-start;
+    }
+    #rolls .rolls__cnt {
+        height: auto;
+    }
+    .rolls__cnt {
+        margin-top: 0;
+        height: auto;
+        max-width: 180px;
+        width: 100%;
+    }
+    .rolls__photo {
+        width: 100%;
+        min-height: auto;
+        max-width: 91px;
+        margin-right: 19px;
+    }
+    .rolls__name a {
+        font-size: 16px;
+        line-height: 19px;
+    }
+    .rolls__name p {
+        margin-top: 9px;
+    }
+    .rolls__add {
+        margin-top: 10px;
+    }
+    .rolls__price strong {
+        font-size: 16px;
+        line-height: 19px;
+        margin-right: 6px;
+    }
+    .rolls__price img{
+        width: 6px;
+    }
+    .catalog-count-value {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .decrement, .increment {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    #beverages {
+        margin-bottom: 60px;
+    }
+    #desserts .rolls__cnt, #sauces .rolls__cnt {
+        height: auto;
+    }
+}
+@media (max-width: 370px){
+    .rolls__menu ul {
+        width: 300px;
+    }
+
+}

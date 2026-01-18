@@ -1,0 +1,76 @@
+header{
+    background: #FFFFFF;
+    box-shadow: 0px 4px 32px rgba(0, 0, 0, 0.1);
+}
+.header__main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 0;
+}
+.header__logo{
+    display: flex;
+}
+.header__flex{
+    display: flex;
+    align-items: center;
+}
+.header__call{
+    margin-right: 40px;
+    display: flex;
+}
+.header__phone{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    display: block;
+    margin-right: 44px;
+    color: #161616;
+}
+.header__basket{
+    display: flex;
+    align-items: center;
+}
+.header__basket span{
+    display: block;
+    margin-left: 12px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #1B1B1B;
+}
+.header__phone svg{
+    display: none;
+}
+@media (max-width: 1099px){
+    .header__main {
+        padding: 16px 0;
+    }
+}
+@media (max-width: 991px){
+    .header__phone {
+        font-size: 16px;
+        line-height: 23px;
+        margin-right: 20px;
+    }
+    .header__call {
+        margin-right: 20px;
+    }
+}
+@media (max-width: 760px){
+    .header__phone{
+        display: none;
+    }
+    .call-for__mob {
+        display: block;
+    }
+    .call-for__mob span{
+        display: none;
+    }
+    .call-for__mob svg{
+        display: block;
+    }
+   #food .call-for__mob svg path{
+        fill: #FFFFFF;
+    }
+}
